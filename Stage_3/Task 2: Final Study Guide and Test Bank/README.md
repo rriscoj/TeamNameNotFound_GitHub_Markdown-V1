@@ -4,8 +4,6 @@ Welcome to the Final Study Guide and Test Bank folder! This directory will conta
 
 This version builds on [Study Guide and Test Bank V1](../../Stage_2/Task%202:%20Study%20Guide%20and%20Test%20Bank%20V1/README.md) from Stage 2 and will incorporate the instructor's feedback and our team's internal review.
 
-> 🚧 **Status: In progress.** The final version of this deliverable is still being developed. This README will be updated once it is completed.
-
 ## 📂 Deliverables & Live Folder Link
 
 All editable documents, PDF exports, and supporting files for this task are maintained in our team's Google Drive workspace:
